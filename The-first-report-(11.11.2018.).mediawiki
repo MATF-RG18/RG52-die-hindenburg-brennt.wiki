@@ -1,7 +1,0 @@
-What I have done so far:
--I just pushed the source code from the last years project.
-
-What I will do next:
--Remove a bug that consists of the game not finishing when you don't hit the Reichstag on the end of the game.
-</br>
-The gifs of the game so far are in the 'screenshots' folder.
