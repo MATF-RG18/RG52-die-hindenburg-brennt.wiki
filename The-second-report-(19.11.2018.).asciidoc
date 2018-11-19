@@ -1,0 +1,7 @@
+What I have done so far:
+Unfortunately, I did not have the time to commit the planned changes to the project for this week. 
+
+What I will do next:
+Remove a bug that consists of the game not finishing when you don't hit the Reichstag on the end of the game.
+
+The gifs of the game so far are in the 'screenshots' folder.
