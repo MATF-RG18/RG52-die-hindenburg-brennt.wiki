@@ -1,0 +1,7 @@
+What I have done so far:
+Remove a bug that consists of the game not finishing when you don't hit the Reichstag on the end of the game.
+
+What I will do next:
+Animate the smoke when the cepelin is on fire.
+
+The gifs of the game so far are in the 'screenshots' folder.
