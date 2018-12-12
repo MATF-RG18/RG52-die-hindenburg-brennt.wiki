@@ -1,0 +1,7 @@
+What I have done so far:
+Added the smoke animation when the cepelin is on fire.
+
+What I will do next:
+Animate the surrounding world (the background).
+
+The gifs of the game so far are in the 'screenshots' folder.
